@@ -39,6 +39,12 @@ A few places where I document my work and learning:
 
 Previously worked in network operations and technical support, with experience in network monitoring, troubleshooting, incident handling, and customer support. Currently working in visa operations while continuing to develop my technical skills.
 
+### Certifications
+
+[Google Cybersecurity](files/Google.pdf)
+
+[IBM Ethical Hacking](files/IBM.pdf)
+
 ## 🌱 Actively Learning
 
 Always learning something new. Right now, I'm focused on strengthening my foundations in Linux, networking, cybersecurity, and systems programming.
