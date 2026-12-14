@@ -54,9 +54,9 @@ Always learning something new. Right now, I'm focused on strengthening my founda
 
 ## 📫 Connect
 
-- [GitHub](https://github.com/BenedictAngelo)
 - [LinkedIn](https://linkedin.com/in/benedictangelo)
 - [Curriculum Vitae](files/CV_Benedict_Angelo_Bumatay.pdf)
+- <BenedictAngelo@protonmail.com>
 
 ---
 
