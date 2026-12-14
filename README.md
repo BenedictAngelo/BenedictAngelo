@@ -28,10 +28,11 @@ This list evolves as I learn and explore new things.
 
 A few places where I document my work and learning:
 
-| Repository                                                               | Description                                             |
-| ------------------------------------------------------------------------ | ------------------------------------------------------- |
-| [angelo-nixos](https://github.com/BenedictAngelo/angelo-nixos)           | My NixOS and system configuration                       |
-| [cybersecurity-lab](https://github.com/BenedictAngelo/cybersecurity-lab) | Cybersecurity notes, references, and practical learning |
+| Repository                                                               | Description                                               |
+| ------------------------------------------------------------------------ | --------------------------------------------------------- |
+| [SecOS](https://github.com/BenedictAngelo/SecOS)                         | My personal NixOS configuration focused in security       |
+| [cybersecurity-lab](https://github.com/BenedictAngelo/cybersecurity-lab) | Cybersecurity notes, references, and practical learning   |
+| [c-lab](https://github.com/BenedictAngelo/c-lab)                         | C programming libraries and memory allocator from scratch |
 
 ## 💼 Background
 
